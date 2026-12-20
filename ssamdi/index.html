@@ -13,8 +13,8 @@
   <link rel="alternate icon" href="./favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <script>if ('WebGL2RenderingContext' in window) document.documentElement.classList.add('gl');</script>
-  <script type="module" crossorigin src="./assets/main-BAL8mOTJ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-hGLkd1Fg.css">
+  <script type="module" crossorigin src="./assets/main-ZCSwIItH.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-DU8FAnGM.css">
 </head>
 <body>
   <canvas class="stage" id="stage" aria-hidden="true"></canvas>
@@ -22,9 +22,12 @@
 
   <header class="masthead" id="top" tabindex="-1">
     <a class="masthead__home" href="#top" aria-label="쌈디의 날들 처음으로">
-      <img src="./favicon.svg" width="38" height="38" alt="">쌈디의 날들
+      <img src="./favicon.svg" width="38" height="38" alt=""><span>쌈디의 날들</span>
     </a>
     <nav aria-label="페이지 메뉴">
+      <button class="preview-toggle" type="button" hidden aria-expanded="false" aria-controls="wardrobe">
+        <svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round"><path d="m3 18 10-10 3 3L6 21ZM10 11l3 3M6 3v5M3.5 5.5h5M18 2v4m-2-2h4m-2 10v6m-3-3h6"/></svg>미리보기
+      </button>
       <a href="#archive"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><circle cx="9" cy="10" r="1.5"/><path d="m4 17 4-3 3 2 5-5 5 5"/></svg>사진첩</a>
       <a id="longevity-link" href="#longevity"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C8 17 3 13 3 8.5 3 3 9 2 12 6c3-4 9-3 9 2.5C21 13 16 17 12 20Z"/></svg>십장생</a>
     </nav>
@@ -58,6 +61,15 @@
         </g></svg></h1>
       <p class="hero__facts">2010년 7월 5일생 <span>말티즈 2kg</span></p>
     </div>
+    <section class="wardrobe" id="wardrobe" aria-labelledby="wardrobe-title" hidden>
+      <div class="wardrobe__head">
+        <h2 id="wardrobe-title">쌈디의 옷장<svg viewBox="0 0 64 60" aria-hidden="true"><use href="#paw-print"/></svg></h2>
+        <button class="wardrobe__reset" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 4v6h6M4 10a8 8 0 1 1 2 8"/></svg>오늘로 돌아가기
+        </button>
+      </div>
+      <div class="wardrobe__choices"></div>
+    </section>
     <button type="button" class="hero__face" aria-label="쌈디 쓰다듬기">
       <svg class="hero__focus" aria-hidden="true" viewBox="0 0 64 60"><use href="#paw-print"/></svg>
       <img class="hero__still" src="./hero/ssamdi-800.webp" alt="" width="800" height="681" fetchpriority="high" draggable="false">
