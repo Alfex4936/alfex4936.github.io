@@ -13,8 +13,8 @@
   <link rel="alternate icon" href="./favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <script>if ('WebGL2RenderingContext' in window) document.documentElement.classList.add('gl');</script>
-  <script type="module" crossorigin src="./assets/main-ChckMTiM.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-C-QqvfI2.css">
+  <script type="module" crossorigin src="./assets/main-DAAi5Tfm.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-CSHY400X.css">
 </head>
 <body>
   <canvas class="stage" id="stage" aria-hidden="true"></canvas>
@@ -52,13 +52,14 @@
     <div class="garden" aria-hidden="true"></div>
     <div class="hero__intro">
       <h1 class="hero__name" id="hero-title">쌈디의 <span>날들</span><svg class="paw" viewBox="0 0 64 60" aria-hidden="true">
-        <g fill="#ff8fab" stroke="white" stroke-width="4">
+        <g id="paw-print" fill="#ff8fab" stroke="white" stroke-width="4">
           <ellipse cx="9" cy="27" rx="7" ry="10" transform="rotate(-24 9 27)"/><ellipse cx="23" cy="13" rx="8" ry="11"/><ellipse cx="42" cy="13" rx="8" ry="11"/><ellipse cx="55" cy="27" rx="7" ry="10" transform="rotate(24 55 27)"/>
           <path d="M32 26c10 0 22 14 22 23 0 8-7 11-15 8-5-2-9-2-14 0-8 3-15 0-15-8 0-9 12-23 22-23Z"/>
         </g></svg></h1>
       <p class="hero__facts">2010년 7월 5일생 <span>말티즈 2kg</span></p>
     </div>
     <button type="button" class="hero__face" aria-label="쌈디 쓰다듬기">
+      <svg class="hero__focus" aria-hidden="true" viewBox="0 0 64 60"><use href="#paw-print"/></svg>
       <img class="hero__still" src="./hero/ssamdi-800.webp" alt="" width="800" height="681" fetchpriority="high" draggable="false">
     </button>
     <button type="button" class="tilt-tip" data-tilt-tip hidden>
